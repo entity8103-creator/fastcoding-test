@@ -1,0 +1,422 @@
+@media screen and (max-width: 1024px) {
+  .container,
+  .top-bar-inner {
+    max-width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  /* Header & Nav */
+  .header-right {
+    gap: 30px;
+  }
+  .main-nav {
+    gap: 20px;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding: 60px 0 40px;
+  }
+  .hero-inner {
+    gap: 20px;
+  }
+  .hero-title {
+    font-size: 42px;
+  }
+  .mock-image {
+    min-height: 380px;
+    top: -60px;
+    transform: scale(1);
+  }
+
+  /* Features Section */
+  .features {
+    padding: 60px 0;
+  }
+  .cards {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    height: auto;
+    gap: 25px;
+  }
+  .feature-card.featured {
+    transform: translateY(0);
+    box-shadow: 0 24px 70px rgba(15, 43, 47, 0.08);
+  }
+
+  /* Feature Spotlight */
+  .feature-spotlight {
+    padding: 60px 0;
+  }
+  .spotlight-grid {
+    gap: 40px;
+  }
+  .spot-left {
+    width: 100%;
+    height: 480px;
+  }
+  .spot-box1 {
+    width: 65%;
+    height: 85%;
+  }
+  .spot-box2 {
+    width: 70%;
+    height: 90%;
+  }
+  .spot-rating {
+    right: -10px;
+    top: -10px;
+    width: 100px;
+    height: 100px;
+  }
+
+  /* About Home */
+  .about-home {
+    padding: 40px 0;
+  }
+  .about-home .container {
+    gap: 30px;
+  }
+  .image-grid-col {
+    grid-template-rows: 200px 160px;
+  }
+
+  /* Services Section*/
+  .services {
+    padding-top: 60px;
+  }
+  .service-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .service-card {
+    height: auto;
+  }
+
+  /* Featured Properties */
+  .featured-properties {
+    padding: 60px 0;
+  }
+  .properties-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .property-card .prop-image {
+    height: 320px;
+  }
+
+  /* Highlight Band */
+  .band-card {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .circle {
+    left: 5%;
+  }
+
+  /* Testimonials */
+  .testimonials {
+    padding: 60px 0;
+  }
+  .testimonial-wrapper {
+    gap: 40px;
+  }
+  .testimonial-image {
+    width: 320px;
+    height: 380px;
+  }
+  .bg-box, .image-box {
+    width: 290px;
+    height: 350px;
+  }
+
+  /* Blog Section */
+  .blog-section {
+    padding: 60px 0;
+  }
+  .blog-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  /* Contact Section */
+  .contact-wrapper {
+    gap: 40px;
+  }
+  .contact-image {
+    width: 100%;
+    height: 280px;
+  }
+  .img-back { width: 45%; height: 75%; }
+  .img-front { width: 75%; height: 80%; }
+  .square-orange { left: 50%; }
+  .square-dark { left: 58%; }
+
+  /* Footer */
+  .footer-top {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  .footer-brand {
+    grid-column: span 3;
+  }
+}
+
+
+
+
+/*SmartPhone*/
+
+@media screen and (max-width: 768px) {
+  /* Khóa cứng lỗi tràn viền ngang */
+  html, body {
+    overflow-x: hidden;
+  }
+
+  /* Header chuyển thành dạng hàng dọc hoặc ẩn bớt */
+  .header-inner {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+  .header-right {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+  .main-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+  }
+  .auth {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  .auth a {
+    margin-left: 0;
+  }
+
+  /* Top Bar ẩn bớt */
+  .contact-info {
+    gap: 15px;
+    font-size: 12px;
+  }
+  .contact-info .contact-item:last-child {
+    display: none;
+  }
+
+  /* Hero Section xếp dọc */
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-left {
+    align-items: center;
+  }
+  .hero-title {
+    font-size: 36px;
+    max-width: 100%;
+  }
+  .arrow-decor {
+    display: none;
+  }
+  .hero-right {
+    flex: 1 0 auto;
+    width: 100%;
+    align-items: center;
+    margin-top: 40px;
+  }
+  .mock-image {
+    top: 0;
+    min-height: 280px;
+  }
+  .overlay-card {
+    left: 10px;
+    bottom: 10px;
+    padding: 10px 20px;
+  }
+  .hero-preview {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+  }
+  .preview-tabs {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Section Headers */
+  .section-header h2,
+  .featured-properties h3,
+  .contact-form h3 {
+    font-size: 28px;
+  }
+
+  /* Spotlight Section xếp dọc */
+  .spotlight-grid {
+    grid-template-columns: 1fr;
+  }
+  .spot-left {
+    height: 350px;
+  }
+  .spot-content {
+    text-align: center;
+  }
+  .spot-content h3 {
+    font-size: 30px;
+  }
+  .benefits {
+    width: 100%;
+    height: auto;
+  }
+  .benefits li {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+  }
+
+  /* About Home xếp dọc */
+  .about-home .container {
+    flex-direction: column;
+  }
+  .about-home .title {
+    font-size: 30px;
+    justify-content: center;
+    text-align: center;
+  }
+  .description, .features-list {
+    max-width: 100%;
+    text-align: left;
+  }
+  .image-grid-col {
+    width: 100%;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 180px);
+  }
+  .item-large {
+    grid-row: span 1;
+  }
+
+  /* Featured Properties Tabs xếp dọc nhẹ */
+  .featured-title {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+  .tabs {
+    gap: 30px;
+  }
+  .tab {
+    font-size: 18px;
+  }
+  .property-card .prop-meta {
+    width: calc(100% - 40px);
+    left: 20px;
+  }
+
+  /* Highlight Band Section */
+  .highlight-band {
+    padding: 40px 10px;
+  }
+  .band-card {
+    width: 100%;
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+  .icon-bot {
+    justify-content: center;
+  }
+  .circle {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    margin: 20px auto 0;
+  }
+
+  /* Testimonials xếp dọc */
+  .testimonial-wrapper {
+    flex-direction: column;
+  }
+  .testimonial-image {
+    width: 280px;
+    height: 320px;
+    margin: 0 auto;
+  }
+  .bg-box, .image-box {
+    width: 250px;
+    height: 290px;
+  }
+  .testimonial-content {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Projects & Subscribe Form */
+  .project-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .project-card {
+    width: 100%;
+  }
+  .subscribe-form {
+    width: 100%;
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    background: transparent;
+    padding: 0;
+  }
+  .input-box {
+    width: 100%;
+    background: #f8f8f8;
+    height: 56px;
+    border-radius: 8px;
+  }
+  .subscribe-form button {
+    width: 100%;
+  }
+
+  /* Contact Section */
+  .contact-wrapper {
+    flex-direction: column;
+  }
+  .contact-left, .contact-form {
+    width: 100%;
+    max-width: 100%;
+  }
+  .contact-form {
+    padding: 20px;
+  }
+
+  /* Footer */
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  .footer-brand, .footer-brand p {
+    grid-column: span 1;
+    max-width: 100%;
+  }
+  .socials {
+    justify-content: center;
+  }
+  .newsletter {
+    justify-content: center;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    font-size: 15px;
+  }
+}
